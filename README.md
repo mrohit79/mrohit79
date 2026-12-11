@@ -1,13 +1,24 @@
-# Hi, I’m Rohit 👋
+<img src="./banner.svg" width="100%" alt="Rohit M, aspiring full stack developer" />
 
-**Aspiring Full Stack Developer · B.Tech CSE, Class of 2029**
-SRM Institute of Science and Technology, Ramapuram
 
 I build clean, responsive web applications with JavaScript and React, and I’m growing towards full stack development.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](YOUR_LINKEDIN_URL)
 [![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square)](YOUR_PORTFOLIO_URL)
+
+---
+
+## About Me
+
+```js
+const rohit = {
+  education: "B.Tech CSE, SRM Institute of Science and Technology, Ramapuram",
+  graduating: 2029,
+  building: ["responsive web apps", "React interfaces"],
+  goal: "Full Stack Developer",
+};
+```
 
 ---
 
@@ -23,18 +34,19 @@ I build clean, responsive web applications with JavaScript and React, and I’m 
 
 ## Featured Projects
 
-### 🎬 [CineScope](https://github.com/mrohit79/cinescope)
-A movie discovery app with title search and detailed movie pages, powered by the OMDb API.
-
-`React` `React Router` `Vite` `CSS` · [Live Demo](https://cinescope-movie1.vercel.app)
-
-### 📚 [Library Management System](https://github.com/mrohit79/library-mangement-system)
-A browser-based app to manage book issues and fines, with a dashboard and persistent local storage.
-
-`JavaScript` `HTML` `CSS` `localStorage`
-
----
-
-## GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrohit79&layout=compact&hide_border=true" alt="Most used languages in my public repositories" />
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🎬 <a href="https://github.com/mrohit79/cinescope">CineScope</a></h3>
+<p>Search movies and dive into plot, cast, ratings and awards, powered by the OMDb API.</p>
+<p><code>React</code> <code>React Router</code> <code>Vite</code> <code>CSS</code></p>
+<p><a href="https://cinescope-movie1.vercel.app"><b>▶ Live Demo</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>📚 <a href="https://github.com/mrohit79/library-mangement-system">Library Management System</a></h3>
+<p>Track book issues and fines from a dashboard, with data saved in the browser.</p>
+<p><code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>localStorage</code></p>
+<p><a href="https://github.com/mrohit79/library-mangement-system"><b>⌘ View Code</b></a></p>
+</td>
+</tr>
+</table>
