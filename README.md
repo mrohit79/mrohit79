@@ -3,9 +3,9 @@
 
 I build clean, responsive web applications with JavaScript and React, and I’m growing towards full stack development.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square)](YOUR_PORTFOLIO_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/rohit-m-079b7a419/)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:rm932500@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square)](https://main-portfolio79.vercel.app/)
 
 ---
 
